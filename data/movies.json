@@ -1,0 +1,47 @@
+[
+    {
+        "id": "mov_675a1b01",
+        "baslik": "Inception",
+        "tur": "Bilim Kurgu",
+        "durum": "İzlendi",
+        "puan": 9,
+        "afis": "https:\/\/image.tmdb.org\/t\/p\/w500\/oYuLEt3zVCKq57qu2F8dT7NIa6f.jpg",
+        "not": "Rüya içinde rüya kurgusu ve müzikleri harika."
+    },
+    {
+        "id": "mov_675a1b02",
+        "baslik": "Howl's Moving Castle",
+        "tur": "Animasyon",
+        "durum": "İzlendi",
+        "puan": 10,
+        "afis": "https:\/\/image.tmdb.org\/t\/p\/w600_and_h900_face\/13kOl2v0nD2OLbVSHnHk8GUFEhO.jpg",
+        "not": "Bir Studio Ghibli filmi."
+    },
+    {
+        "id": "mov_675a1b03",
+        "baslik": "The Batman",
+        "tur": "Aksiyon",
+        "durum": "İzlenecek",
+        "puan": null,
+        "afis": "https:\/\/image.tmdb.org\/t\/p\/w500\/74xTEgt7R36Fpooo50r9T25onhq.jpg",
+        "not": "Hafta sonu izlenecekler listesinde."
+    },
+    {
+        "id": "mov_6b1dabc2ec0d8",
+        "baslik": "🕷️Spider-Man: Beyond the Spider-Verse",
+        "tur": "Animasyon",
+        "durum": "İzlenecek",
+        "puan": 10,
+        "afis": "https:\/\/image.tmdb.org\/t\/p\/w600_and_h900_face\/p5vmsLS98qZXWzsHt18O1nDFWxQ.jpg",
+        "not": "2027 yılında vizyona girecek."
+    },
+    {
+        "id": "mov_6b1dbce6aac1b",
+        "baslik": "Dune: Part Two",
+        "tur": "Bilim Kurgu",
+        "durum": "İzlendi",
+        "puan": 10,
+        "afis": "https:\/\/image.tmdb.org\/t\/p\/w600_and_h900_face\/6izwz7rsy95ARzTR3poZ8H6c5pp.jpg",
+        "not": "Sinematografi ve ses tasarımı büyüleyici."
+    }
+]
